@@ -1,8 +1,8 @@
 class Foxbrush < Formula
   desc "Control volume, brightness and playback from the edges of your Mac trackpad"
   homepage "https://github.com/cipherleaf/foxbrush"
-  url "https://github.com/cipherleaf/foxbrush/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "9279037fa91d2bcff1038842212156dab75fe44fa5287b5ec93925133f64b52d"
+  url "https://github.com/cipherleaf/foxbrush/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "9bf6b3f676c8537a8e492aa25ebd6af607502737e600808a35b0f64ec0911769"
   license "MIT"
 
   depends_on macos: :ventura
